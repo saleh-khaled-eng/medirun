@@ -1,0 +1,9 @@
+secrets.h
+.env
+*.key
+.pio/
+.vscode/
+build/
+__pycache__/
+.DS_Store
+Thumbs.db
